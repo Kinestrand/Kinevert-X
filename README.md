@@ -10,7 +10,7 @@ Kinevert-X opens, inspects, repairs and converts 3D assets on Windows x64. Work 
 2. Extract the entire ZIP to a short, writable path such as **C:\Apps**. Keep the extracted files together.
 3. Open **Kinevert-X.exe**. Drop a model into the window and press **F** to frame it.
 
-The Windows preview is unsigned. To check a download, run `Get-FileHash .\Kinevert-X-1.1.3-win32-x64.zip` in PowerShell and compare the result with the SHA-256 file on the release page.
+The Windows release is unsigned. To check a download, run `Get-FileHash .\Kinevert-X-1.1.3-win32-x64.zip` in PowerShell and compare the result with the SHA-256 file on the release page.
 
 ## What's new in 1.1.3
 
@@ -24,6 +24,6 @@ The Windows preview is unsigned. To check a download, run `Get-FileHash .\Kineve
 - Try OBJ, GLB, glTF, FBX, STEP, IGES, PLY, SPZ, SPLAT or SOG input. Output choices depend on the asset type. STL cannot store UVs or material assignments.
 - Mesh conversion and automatic retopology are separate operations. Compare outlines, openings and seams before using a generated cage. Automatic retopology can distort details or produce intersections. Complex assemblies may fail quality checks and block export.
 - CAD previews are tessellated. An exported mesh does not preserve a parametric feature tree or certify manufacturing tolerances.
-- Model processing runs locally. **About → Check for Updates** checks GitHub for stable releases only. Download previews such as 1.1.3 manually using the link above. Third-party notices are included in the extracted folder.
+- Model processing runs locally. To update from 1.1.2, open **About** and select **Check for Updates**. The updater checks GitHub for stable releases only. Third-party notices are included in the extracted folder.
 
 [Report a problem](https://github.com/Kinestrand/Kinevert-X/issues) with the app version, Windows version, input format, settings and steps to reproduce it. Issues are public. Leave private models and personal paths out of reports.
