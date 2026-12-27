@@ -2,7 +2,7 @@
 
 Kinevert-X opens, inspects, repairs and converts 3D assets on Windows x64. Work locally with meshes, CAD parts, garments and Gaussian splats.
 
-[**Download Kinevert-X for Windows x64**](https://github.com/Kinestrand/Kinevert-X/releases/download/v1.1.1/Kinevert-X-1.1.1-win32-x64.zip)  |  [Release notes and checksums](https://github.com/Kinestrand/Kinevert-X/releases)
+[**Download Kinevert-X for Windows x64**](https://github.com/Kinestrand/Kinevert-X/releases/download/v1.1.2/Kinevert-X-1.1.2-win32-x64.zip)  |  [Release notes and checksums](https://github.com/Kinestrand/Kinevert-X/releases)
 
 ## Start the portable app
 
@@ -10,7 +10,7 @@ Kinevert-X opens, inspects, repairs and converts 3D assets on Windows x64. Work 
 2. Extract the entire ZIP to a short, writable path such as **C:\Apps**. Keep the extracted files together.
 3. Open **Kinevert-X.exe**. Drop a model into the window and press **F** to frame it.
 
-The Windows preview is unsigned. To check a download, run `Get-FileHash .\Kinevert-X-1.1.1-win32-x64.zip` in PowerShell and compare the result with the SHA-256 file on the release page.
+The Windows preview is unsigned. To check a download, run `Get-FileHash .\Kinevert-X-1.1.2-win32-x64.zip` in PowerShell and compare the result with the SHA-256 file on the release page.
 
 ## What to expect
 
