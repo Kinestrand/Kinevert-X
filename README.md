@@ -2,7 +2,7 @@
 
 Kinevert-X opens, inspects, repairs and converts 3D assets on Windows x64. Work locally with meshes, CAD parts, garments and Gaussian splats.
 
-[**Windows downloads and release notes**](https://github.com/Kinestrand/Kinevert-X/releases)
+[**Download Kinevert-X for Windows x64**](https://github.com/Kinestrand/Kinevert-X/releases/download/v1.1.1/Kinevert-X-1.1.1-win32-x64.zip)  |  [Release notes and checksums](https://github.com/Kinestrand/Kinevert-X/releases)
 
 ## Start the portable app
 
