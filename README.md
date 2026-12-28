@@ -1,5 +1,7 @@
 # Kinevert-X
 
+The idea for this came after my overly ambitious students decided to retopologize CAD models for my advanced motion graphics class rather than just clean them up.  I decided to build a tool to help the next time I teach the class.  I teach in the animation program at MTSU ( https://mtsu.edu/animation ) the #1 program in the state of TN, right outside of Nashville.
+
 Kinevert-X opens, inspects, repairs and converts 3D assets on Windows x64. Work locally with meshes, CAD parts, garments and Gaussian splats.
 
 [**Download Kinevert-X 1.1.3 for Windows x64**](https://github.com/Kinestrand/Kinevert-X/releases/download/v1.1.3/Kinevert-X-1.1.3-win32-x64.zip)  |  [Release notes and checksums](https://github.com/Kinestrand/Kinevert-X/releases/tag/v1.1.3)
